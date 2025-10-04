@@ -1,0 +1,173 @@
+@media screen and (max-width: 1200px) {
+    .information {
+        display: none;
+    }
+
+    .information_1 {
+        width: 100%;
+        justify-content: center;
+    }
+
+
+    .information_1  .mt-1 {
+        margin-top: 0 !important;
+    }
+
+    .maskimage{
+width: 380px;
+    }
+    .maskimage h1{
+font-size: 50px;
+    }
+    .amount_section img {
+        width: 400px;
+        height: 565px;
+    }
+    
+}
+@media screen and (max-width: 991px) {
+    .information {
+        display: none;
+    }
+
+    
+
+
+    .bt{
+        margin-bottom: 20px;
+    }
+
+
+    .hh{
+        margin-left: 530px;
+    }
+
+
+
+   
+
+        .fs-1 {
+            font-size: calc(2.375rem + 0.5vw) !important;
+        }
+
+        .space {
+            letter-spacing: 0px;
+        }
+
+        .fs-6 {
+            font-size: 0.8rem !important;
+        }
+
+        .text_1{
+            margin-left: 10px;
+        }
+
+        .fs-4 {
+            font-size: calc(1.275rem + 0vw) !important;
+        }
+
+        #amount-input {
+            width: 130px;
+            padding: 10px;
+            border-radius: 20px;
+            margin-bottom: 0;
+        }
+
+        .amount-buttons {
+
+            gap: 10px;}
+
+            .text {
+              
+               padding: 15px;
+                margin-top: 15PX;
+            }
+
+            .footer_image {
+                width: 100%;
+                margin-left: 30px;
+                margin-top: 20px;
+            }
+}
+
+@media screen and (max-width: 768px) {
+
+    
+h1{
+    font-size: 3rem;
+}
+h2{
+    font-size: 2.5rem;
+}
+h3{
+    font-size: 2rem;
+}
+h3{
+    font-size: 1.5rem;
+}
+h4{
+    font-size: 1rem;
+}
+    .information {
+        display: none;
+    }
+
+    .information_1 {
+        width: 100%;
+        justify-content: center; /* This centers the content inside */
+    }
+
+
+
+    .bt{
+        margin-bottom: 20px;
+    }
+
+
+    .hh{
+        margin-left: 259px;
+    }
+
+
+
+    .amount_section img {
+        width: 350px;
+        height: 500px;}
+
+        .fs-1 {
+            font-size: calc(2.375rem + 0.5vw) !important;
+        }
+
+        .space {
+            letter-spacing: 0px;
+        }
+
+        .fs-6 {
+            font-size: 0.8rem !important;
+        }
+
+        .text_1{
+            margin-left: 0px;
+        }
+
+        .fs-4 {
+            font-size: calc(1.275rem + 0vw) !important;
+        }
+
+        #amount-input {
+            width: 130px;
+            padding: 10px;
+            border-radius: 20px;
+            margin-bottom: 0;
+        }
+
+        .amount-buttons {
+
+            gap: 10px;}
+
+            .text {
+              
+               padding: 15px;
+                margin-top: 15PX;
+            }
+}
